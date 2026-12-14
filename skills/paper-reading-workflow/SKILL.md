@@ -79,6 +79,7 @@ A disciplined, evidence-grounded workflow implementing S. Keshav's **Three-Pass 
    - Read all body sections + relevant Methods/Experimental/Model Setup sections carefully.
    - Visually inspect ALL main figures (render/crop via `zotero_get_page_layout` + `zotero_read_pdf_pages(format="image")` or `crop_pdf_figure.py` + `read_file`).
    - **Required Deep-Detail Pass 2 Output Sections**:
+     0. **论文简要解析（关键问题与解决方法总览）**：置于 Pass 2 输出最前面。基于论文 **Abstract、Introduction 与 Conclusion** 提炼出“本文解决什么关键科学/工程问题 → 此前方案卡在哪里 → 本文核心解决方法与关键定量结果”，确保即使 Pass 1 未细读或直接跳入 Pass 2，也能先建立完整全局锚点。
      1. **设计动机与层级/模块逐一拆解（Design Rationale & Architecture）**：解释每一个结构层、算法模块或实验组件的物理/数学角色（“是什么 → 怎么工作 → 为什么这样设计、解决什么瓶颈”）。
      2. **制造/实现/实验与测试链路细节（Fabrication / Implementation / Setup）**：材料/尺寸/工艺步骤、测量传感器与标定方式、数据处理与核心公式（标明每个变量含义与单位）。
      3. **逐图逐子图深度解读（Figure-by-Figure & Subpanel Analysis）**：逐个说明 `Fig. 1a, 1b...` 到末图展现的现象、坐标轴/控制变量、关键数值、曲线拐点与反常表现（如尺度反转）及其背后机制。

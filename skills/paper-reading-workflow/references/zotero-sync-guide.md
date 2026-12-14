@@ -67,7 +67,7 @@ Maintain **one** Child Note per paper titled `[Three-Pass] <Short Title>`.
 Recommended Deep-Detail Note Sections (write in crisp, plain `humanizer-zh` academic prose—direct verbs, no filler praise, no stacked synonyms, preserve exact numbers/conditions/attributions):
 - `## 元数据与索引`
 - `## Pass 1：粗读与 5C 评估`
-- `## Pass 2：精读（方法机理、工艺/实现与逐图证据）` — must include: 1) 设计动机与模块逐一拆解；2) 加工/实现/标定与核心公式；3) 逐图逐子图分析；4) 方案对比与权衡；5) 误差核查与待补引文。
+- `## Pass 2：精读（简要解析、方法机理、工艺/实现与逐图证据）` — must include: 0) 论文简要解析（基于 Abstract/Introduction/Conclusion 提炼关键问题与解决方法，置于最前）；1) 设计动机与模块逐一拆解；2) 加工/实现/标定与核心公式；3) 逐图逐子图分析；4) 方案对比与权衡；5) 误差核查与待补引文。
 - `## Pass 3：虚拟复现与深度批判` — must include: 1) 虚拟复现缺口；2) 假设质疑与局限对照；3) 写作借鉴与本课题启发。
 
 ## 6. Local / Uploaded PDF Intake

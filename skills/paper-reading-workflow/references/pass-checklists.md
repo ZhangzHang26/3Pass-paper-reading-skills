@@ -16,7 +16,8 @@ Score each dimension `高 / 中 / 低` (or `1-5`) with a concise 1–2 sentence 
 
 ## 2. Deep-Detail Pass 2 Standard (Mandatory Depth Floor)
 
-Pass 2 must NOT stop at high-level metrics. Always cover these 5 depth pillars (adapting specifics to the paper's discipline below):
+Pass 2 must NOT stop at high-level metrics. Always open with a self-contained overview and then cover all 5 depth pillars (adapting specifics to the paper's discipline below):
+0. **Brief Paper Synthesis (Core Problem & Solution Overview)**: Placed at the very beginning of Pass 2 output. Synthesize from the paper's **Abstract, Introduction, and Conclusion** what core problem the paper tackles, where prior approaches fall short, and what solution and headline outcome the paper delivers—so Pass 2 remains self-contained even if Pass 1 was skipped or lightly skimmed.
 1. **Design Rationale ("Why" behind every component)**: Explain what bottleneck each layer/module/step targets and how the parts couple together.
 2. **Implementation / Fabrication / Formula Chain**: Step-by-step build/training/measurement pipeline, exact variable definitions, units, calibration, and data-reduction equations.
 3. **Subpanel-by-Subpanel Figure Analysis**: Inspect every subpanel (`a, b, c...`) of main figures—axes, units, controls, curve trends, inflection points, anomalies (e.g., scale inversions), and underlying physical/mathematical causes.
